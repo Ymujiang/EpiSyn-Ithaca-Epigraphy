@@ -1,0 +1,124 @@
+{
+  "iphi_parquet": {
+    "train-00000-of-00001.parquet": {
+      "bytes": 24148864,
+      "sha256": "75bf5c4ceb1a1976e5d3bed5b721eacc4203ba1b46867caf804f99eef2a1f3bd"
+    },
+    "validation-00000-of-00001.parquet": {
+      "bytes": 3079721,
+      "sha256": "526a5ebb7b563b38e5898398e86c2b14aa06872b65a26748871a08f17815c342"
+    },
+    "test-00000-of-00001.parquet": {
+      "bytes": 2998912,
+      "sha256": "95bad93987469c4adc17caf7a495a03ef7119269fd3358280c22ede8e6f67372"
+    },
+    "README.md": {
+      "bytes": 4025,
+      "sha256": "b686108b04eb532b1346ec56c713c388f925a79e6e5b4f6d5faead4226ee490c"
+    }
+  },
+  "official_repo": {
+    "train/config.py": {
+      "bytes": 6497,
+      "sha256": "210d76fd200f3c54fef88cd3bcfa7813e06288b20de89bb472f845a9827dfa54"
+    },
+    "train/dataloader.py": {
+      "bytes": 14692,
+      "sha256": "1c7e46d0dd955ed5cd728d16e23e6945d2542c6d9a861d22641ed8d391eea849"
+    },
+    "train/experiment.py": {
+      "bytes": 24712,
+      "sha256": "d23d7734a7ad7b6f91b27c6fab5274f0bdcc754af1dd45c4ddb53bfeace7194d"
+    },
+    "train/data/iphi-wordlist.txt": {
+      "bytes": 6349929,
+      "sha256": "6c1b87511430cc2f5187429149d84f1a135cff26c061bd64311be2d842ce8451"
+    },
+    "train/data/iphi-region-main.txt": {
+      "bytes": 517,
+      "sha256": "144a87440aba77600091226d7a4844ea009317a57f45480e9950bad2047a972a"
+    },
+    "train/data/iphi-region-sub.txt": {
+      "bytes": 2330,
+      "sha256": "6ceafd6a83f66ed4052f7b801ca15b4a5dfb2ba872a211f5700226146cce3485"
+    },
+    "ithaca/__init__.py": {
+      "bytes": 583,
+      "sha256": "10dbec60cb5bdb8850e2dc0c0ddef46d085fcf193f9f33837026d666db8d30f7"
+    },
+    "ithaca/models/__init__.py": {
+      "bytes": 583,
+      "sha256": "10dbec60cb5bdb8850e2dc0c0ddef46d085fcf193f9f33837026d666db8d30f7"
+    },
+    "ithaca/models/model.py": {
+      "bytes": 7711,
+      "sha256": "cfb91545c49247af4a43b8af40a2b422d39d3b35cad6d3fc4fcd9aa434fa64ef"
+    },
+    "ithaca/models/bigbird.py": {
+      "bytes": 3605,
+      "sha256": "6de432adf850a51f0c8ae38a23462eb991c5b734a79be6f1c17458760fca8719"
+    },
+    "ithaca/models/bigbird_attention.py": {
+      "bytes": 24366,
+      "sha256": "cd2208b1ef465623255e74655424278588be56e1f2ed49de59002c72de653ad4"
+    },
+    "ithaca/models/common_layers.py": {
+      "bytes": 10451,
+      "sha256": "648c058604336ebee2a75a0c1291d279f4128423b893095680a1c1344fc7ec0c"
+    },
+    "ithaca/util/__init__.py": {
+      "bytes": 583,
+      "sha256": "10dbec60cb5bdb8850e2dc0c0ddef46d085fcf193f9f33837026d666db8d30f7"
+    },
+    "ithaca/util/alphabet.py": {
+      "bytes": 5283,
+      "sha256": "23bd025de9ff3fe814e49a1277fc07ba88053b2d7d0ae70c385a9f5cc0d334a6"
+    },
+    "ithaca/util/dates.py": {
+      "bytes": 2322,
+      "sha256": "1e74e560f0de491e976ed3797834bc0ea26e880a48629d0f7c8d54d3b1da43ce"
+    },
+    "ithaca/util/eval.py": {
+      "bytes": 20950,
+      "sha256": "56cf855302f97a6c351c3dff3b07c97a957ba617d8b7a3c7f866c93374ebebd9"
+    },
+    "ithaca/util/loss.py": {
+      "bytes": 3769,
+      "sha256": "e6a42bfb87102962476bb7e51eac407fc2dcbe76ce91f3591e4398f4d402c896"
+    },
+    "ithaca/util/optim.py": {
+      "bytes": 6269,
+      "sha256": "82fdc4552fb446f311be42d2f33645a15aab0d32c2079799746f24995ffb0176"
+    },
+    "ithaca/util/region_names.py": {
+      "bytes": 1762,
+      "sha256": "c6720f9504d89123d461aa717f74aa5e86a559f38f9a7da349aa9349c842ab93"
+    },
+    "ithaca/util/text.py": {
+      "bytes": 4780,
+      "sha256": "2410268588ecdd12a96226c344f10c4774afbe7e8ed05edab58792e80a0bfff1"
+    },
+    "ithaca/eval/__init__.py": {
+      "bytes": 583,
+      "sha256": "10dbec60cb5bdb8850e2dc0c0ddef46d085fcf193f9f33837026d666db8d30f7"
+    },
+    "ithaca/eval/inference.py": {
+      "bytes": 8574,
+      "sha256": "9ae45cacdddc8e468aaff107ac706530b7eadf70c98ce8f59c6c4d549d0ddd82"
+    },
+    "inference_example.py": {
+      "bytes": 4486,
+      "sha256": "e26b3a03f2c4667f64156437e316ea8d1945c1213a6d3c3ac640b9a89723bcc9"
+    },
+    "example_input.txt": {
+      "bytes": 956,
+      "sha256": "8de500539fb3c4fe2ca19c062672aff2390090e2c7fa2d96335947494ab8c47c"
+    }
+  },
+  "checkpoint": {
+    "checkpoint_v1.pkl": {
+      "bytes": 202256537,
+      "sha256": "d98c2a04bc2057a7c09b9edfce7b82d94931652ab858593cd12f9389f7f57afa"
+    }
+  }
+}

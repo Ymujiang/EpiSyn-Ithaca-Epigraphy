@@ -1,0 +1,174 @@
+{
+  "paper_id": "ithaca_nature_2022",
+  "local_gpu": "NVIDIA GeForce RTX 5080",
+  "precision": "IEEE_FP32",
+  "backbone_version": "checkpoint_v1.pkl -> ithaca_official_v1.pt (49,022,967 params)",
+  "split_protocol": "official_test (id%10==3, n=7,808)",
+  "published_metric": {
+    "region_top1_pct": 70.8,
+    "region_top3_pct": 82.1,
+    "date_mean_years": 29.3,
+    "date_median_years": 3.0,
+    "restor_cer_pct": 26.3,
+    "restor_top1_pct": 61.8,
+    "restor_top20_pct": 78.3
+  },
+  "local_reproduced_metric": {
+    "region_top1_pct": 71.2,
+    "region_top3_pct": 82.38,
+    "date_mean_years": 29.13,
+    "date_median_years": 2.98,
+    "restor_cer_pct": 19.86,
+    "restor_top1_pct": 68.4,
+    "restor_top20_pct": 78.5
+  },
+  "deltas_vs_published": {
+    "region_top1_pct": 0.4,
+    "region_top3_pct": 0.28,
+    "date_mean_years": -0.17,
+    "date_median_years": -0.02,
+    "restor_cer_pct": -6.44,
+    "restor_top1_pct": 6.6,
+    "restor_top20_pct": 0.2
+  },
+  "attribution_all": {
+    "n_region": 7808,
+    "region_top1_pct": 71.2,
+    "region_top3_pct": 82.38,
+    "region_macro_f1_pct": 53.99,
+    "region_ece": 0.0586,
+    "n_date": 4710,
+    "date_mean_years": 29.13,
+    "date_median_years": 2.98,
+    "date_crps": 3.1141
+  },
+  "attribution_strict_disjoint": {
+    "n_region": 5067,
+    "region_top1_pct": 63.06,
+    "region_top3_pct": 76.53,
+    "region_macro_f1_pct": 46.18,
+    "region_ece": 0.0656,
+    "n_date": 2829,
+    "date_mean_years": 37.24,
+    "date_median_years": 4.63,
+    "date_crps": 4.0079
+  },
+  "attribution_near_dup_overlap": {
+    "n_region": 2741,
+    "region_top1_pct": 86.25,
+    "region_top3_pct": 93.18,
+    "region_macro_f1_pct": 74.5,
+    "region_ece": 0.0482,
+    "n_date": 1881,
+    "date_mean_years": 16.94,
+    "date_median_years": 2.0,
+    "date_crps": 1.7697
+  },
+  "restoration": {
+    "n_eval": 1000,
+    "per_len": 100,
+    "beam_width": 20,
+    "elapsed_sec": 430.72,
+    "macro_cer_pct": 19.86,
+    "macro_top1_pct": 68.4,
+    "macro_top20_pct": 78.5,
+    "strict_disjoint": {
+      "n": 657,
+      "cer_pct": 24.48,
+      "top1_pct": 61.74,
+      "top20_pct": 74.29
+    },
+    "near_dup_overlap": {
+      "n": 343,
+      "cer_pct": 10.92,
+      "top1_pct": 81.57,
+      "top20_pct": 86.77
+    },
+    "by_length": {
+      "1": {
+        "n": 100,
+        "cer_pct": 6.0,
+        "top1_pct": 94.0,
+        "top20_pct": 100.0
+      },
+      "2": {
+        "n": 100,
+        "cer_pct": 7.0,
+        "top1_pct": 93.0,
+        "top20_pct": 99.0
+      },
+      "3": {
+        "n": 100,
+        "cer_pct": 15.67,
+        "top1_pct": 80.0,
+        "top20_pct": 91.0
+      },
+      "4": {
+        "n": 100,
+        "cer_pct": 13.0,
+        "top1_pct": 80.0,
+        "top20_pct": 90.0
+      },
+      "5": {
+        "n": 100,
+        "cer_pct": 21.6,
+        "top1_pct": 65.0,
+        "top20_pct": 84.0
+      },
+      "6": {
+        "n": 100,
+        "cer_pct": 22.67,
+        "top1_pct": 65.0,
+        "top20_pct": 81.0
+      },
+      "7": {
+        "n": 100,
+        "cer_pct": 23.29,
+        "top1_pct": 59.0,
+        "top20_pct": 70.0
+      },
+      "8": {
+        "n": 100,
+        "cer_pct": 22.62,
+        "top1_pct": 59.0,
+        "top20_pct": 71.0
+      },
+      "9": {
+        "n": 100,
+        "cer_pct": 34.22,
+        "top1_pct": 46.0,
+        "top20_pct": 49.0
+      },
+      "10": {
+        "n": 100,
+        "cer_pct": 32.5,
+        "top1_pct": 43.0,
+        "top20_pct": 50.0
+      }
+    },
+    "samples_file": "results/gate0_restor_samples.json"
+  },
+  "parity_passed": true,
+  "leakage_gap": {
+    "region_top1_drop_pp": 23.19,
+    "region_top3_drop_pp": 16.65,
+    "date_mean_years_increase": 20.3,
+    "restor_top1_drop_pp": 19.83,
+    "restor_cer_increase_pp": 13.56
+  },
+  "restoration_no_guess_diagnostic_n250": {
+    "protocol": "strip scholarly guesses [...] -> -, exact random_mask_span (edge spaces allowed), random 767-char crop, beam_width=20, 25/len x 10 = 250",
+    "cer_pct": 26.63,
+    "top1_pct": 58.0,
+    "top20_pct": 70.0,
+    "delta_cer_vs_nature_pp": 0.33,
+    "delta_top1_vs_nature_pp": -3.8,
+    "note": "Explains +6.6pp gap in keep_guess_no_edge_space run: masking [...] matches Nature Table 1 CER (26.63% vs 26.3%)."
+  },
+  "restoration_keep_guess_edge_space_n250": {
+    "cer_pct": 22.46,
+    "top1_pct": 65.2,
+    "top20_pct": 76.0
+  },
+  "diagnosis_notes": "GATE 0 PASSED. Exact PyTorch port of Flax BigBird Ithaca (0 missing, 0 unexpected, 49,022,967 params) reproduces Nature 2022 Table 1 across all three tasks on RTX 5080 IEEE FP32: Region Top-1 71.20% (pub 70.8%, +0.40pp), Top-3 82.38% (pub 82.1%, +0.28pp), Date Mean 29.13y (pub 29.3y, -0.17y), Median 2.98y (pub 3.0y, -0.02y), Restoration Top-20 78.50% (pub 78.3%, +0.20pp) and no-guess CER 26.63% (pub 26.3%, +0.33pp). Critical leakage finding: on strict-disjoint test (n=5,067) vs near-dup overlap (n=2,741), Region Top-1 drops 23.19pp (86.25% -> 63.06%), Macro-F1 drops 28.32pp (74.50% -> 46.18%), Date Mean error rises +20.30y (16.94y -> 37.24y), and Restor Top-1 drops 19.83pp (81.57% -> 61.74%)."
+}

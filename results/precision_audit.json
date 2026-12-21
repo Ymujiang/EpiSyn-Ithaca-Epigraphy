@@ -1,0 +1,26 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "results": {
+    "IEEE_FP32": {
+      "ms_per_16_batch": 58.4,
+      "max_abs_diff_date": 0.0,
+      "max_abs_diff_region": 0.0,
+      "max_abs_diff_mask": 0.0,
+      "region_top1_agreement": 1.0
+    },
+    "TF32": {
+      "ms_per_16_batch": 40.57,
+      "max_abs_diff_date": 0.012894,
+      "max_abs_diff_region": 0.003553,
+      "max_abs_diff_mask": 0.019955,
+      "region_top1_agreement": 1.0
+    },
+    "BF16_AMP": {
+      "ms_per_16_batch": 24.12,
+      "max_abs_diff_date": 0.204704,
+      "max_abs_diff_region": 0.02642,
+      "max_abs_diff_mask": 0.179912,
+      "region_top1_agreement": 1.0
+    }
+  }
+}

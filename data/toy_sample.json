@@ -1,0 +1,20 @@
+[
+  {
+    "phi_id": 100001,
+    "note": "Public-domain classical Athenian decree formulaic toy fixture for unit testing.",
+    "text": "εδοξεν τηι βουληι και τωι δημωι αθηναιων εις τον αιει χρονον.",
+    "region_sub_local": 0,
+    "region_sub_name": "Attica",
+    "date_min": -425,
+    "date_max": -415
+  },
+  {
+    "phi_id": 100002,
+    "note": "Public-domain Delphic manumission formulaic toy fixture for unit testing.",
+    "text": "αποδομενος επι λυσει επιστευσε τωι απολλωνι βεβαιωτηρ καταδουλισμωι.",
+    "region_sub_local": 1,
+    "region_sub_name": "Delphi",
+    "date_min": -200,
+    "date_max": -100
+  }
+]

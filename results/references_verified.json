@@ -1,0 +1,666 @@
+{
+  "english": {
+    "assael2022ithaca": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1038/s41586-022-04448-z",
+      "title": "Restoring and attributing ancient texts using deep neural networks",
+      "authors": [
+        "Yannis M. Assael",
+        "Thea Sommerschield",
+        "Brendan Shillingford",
+        "Mahyar Bordbar",
+        "John Pavlopoulos",
+        "Marita Chatzipanagiotou",
+        "Ion Androutsopoulos",
+        "Jonathan R. W. Prag",
+        "Nando de Freitas"
+      ],
+      "venue": "Nature",
+      "year": 2022,
+      "volume": "603",
+      "issue": "7900",
+      "page": "280-283",
+      "type": "article"
+    },
+    "assael2019pythia": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/d19-1668",
+      "title": "Restoring ancient text using deep learning: a case study on Greek epigraphy",
+      "authors": [
+        "Yannis M. Assael",
+        "Thea Sommerschield",
+        "Jonathan R. W. Prag"
+      ],
+      "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "year": 2019,
+      "volume": "",
+      "issue": "",
+      "page": "6367-6374",
+      "type": "conference-paper"
+    },
+    "sommerschield2023survey": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1162/coli_a_00481",
+      "title": "Machine Learning for Ancient Languages: A Survey",
+      "authors": [
+        "Thea Sommerschield",
+        "Yannis M. Assael",
+        "John Pavlopoulos",
+        "Vanessa Stefanak",
+        "Andrew W. Senior",
+        "Chris Dyer",
+        "John Bodel",
+        "Jonathan R. W. Prag",
+        "Ion Androutsopoulos",
+        "Nando de Freitas"
+      ],
+      "venue": "Computational Linguistics",
+      "year": 2023,
+      "volume": "49",
+      "issue": "3",
+      "page": "703-747",
+      "type": "article"
+    },
+    "zaheer2020bigbird": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.48550/arxiv.2007.14062",
+      "title": "Big Bird: Transformers for Longer Sequences",
+      "authors": [
+        "Manzil Zaheer",
+        "Guru Guruganesh",
+        "Avinava Dubey",
+        "Joshua Ainslie",
+        "Chris Alberti",
+        "Santiago Ontañón",
+        "Philip Pham",
+        "Anirudh Ravula",
+        "Qifan Wang",
+        "Yang, Li",
+        "Amr AbdelFatah Ahmed"
+      ],
+      "venue": "neural information processing systems",
+      "year": 2020,
+      "volume": "33",
+      "issue": "",
+      "page": "17283-17297",
+      "type": "conference-paper"
+    },
+    "vaswani2017attention": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.48550/arxiv.1706.03762",
+      "title": "Attention Is All You Need",
+      "authors": [
+        "Ashish Vaswani",
+        "Noam Shazeer",
+        "Niki Jitendra Parmar",
+        "Jakob Uszkoreit",
+        "Llion Jones",
+        "Aidan N. Gomez",
+        "Łukasz Kaiser",
+        "Illia Polosukhin"
+      ],
+      "venue": "neural information processing systems",
+      "year": 2017,
+      "volume": "30",
+      "issue": "",
+      "page": "5998-6008",
+      "type": "conference-paper"
+    },
+    "macmullen1982epigraphic": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.2307/294470",
+      "title": "The Epigraphic Habit in the Roman Empire",
+      "authors": [
+        "Ramsay MacMullen"
+      ],
+      "venue": "The American Journal of Philology",
+      "year": 1982,
+      "volume": "103",
+      "issue": "3",
+      "page": "233",
+      "type": "article"
+    },
+    "rhodes2008threebarsigma": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1017/s000983880800058x",
+      "title": "AFTER THE THREE-BAR SIGMA CONTROVERSY: THE HISTORY OF ATHENIAN IMPERIALISM REASSESSED",
+      "authors": [
+        "Peter John Rhodes"
+      ],
+      "venue": "The Classical Quarterly",
+      "year": 2008,
+      "volume": "58",
+      "issue": "2",
+      "page": "501-506",
+      "type": "article"
+    },
+    "fetaya2020babylonian": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1073/pnas.2003794117",
+      "title": "Restoration of fragmentary Babylonian texts using recurrent neural networks",
+      "authors": [
+        "Ethan Fetaya",
+        "Yonatan Lifshitz",
+        "Elad Aaron",
+        "Shai Gordin"
+      ],
+      "venue": "Proceedings of the National Academy of Sciences",
+      "year": 2020,
+      "volume": "117",
+      "issue": "37",
+      "page": "22743-22751",
+      "type": "article"
+    },
+    "kang2021joseon": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/2021.naacl-main.317",
+      "title": "Restoring and Mining the Records of the Joseon Dynasty via Neural Language Modeling and Machine Translation",
+      "authors": [
+        "Kyeongpil Kang",
+        "Kyohoon Jin",
+        "Soyoung Yang",
+        "Soojin Jang",
+        "Jaegul Choo",
+        "Youngbin Kim"
+      ],
+      "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+      "year": 2021,
+      "volume": "",
+      "issue": "",
+      "page": "4031-4042",
+      "type": "conference-paper"
+    },
+    "luo2019decipherment": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/p19-1303",
+      "title": "Neural Decipherment via Minimum-Cost Flow: From Ugaritic to Linear B",
+      "authors": [
+        "Jiaming Luo",
+        "Yuan Jie Cao",
+        "Regina Barzilay"
+      ],
+      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "year": 2019,
+      "volume": "",
+      "issue": "",
+      "page": "3146-3155",
+      "type": "conference-paper"
+    },
+    "luo2021deciphering": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1162/tacl_a_00354",
+      "title": "Deciphering Undersegmented Ancient Scripts Using Phonetic Prior",
+      "authors": [
+        "Jiaming Luo",
+        "Frederik Hartmann",
+        "Enrico Santus",
+        "Regina Barzilay",
+        "Yuan Jie Cao"
+      ],
+      "venue": "Transactions of the Association for Computational Linguistics",
+      "year": 2021,
+      "volume": "9",
+      "issue": "",
+      "page": "69-81",
+      "type": "article"
+    },
+    "bamman2020latinbert": {
+      "source": "openalex_search",
+      "verified": true,
+      "doi": "10.48550/arxiv.2009.10053",
+      "title": "Latin BERT: A Contextual Language Model for Classical Philology",
+      "authors": [
+        "David Bamman",
+        "Patrick J. Burns"
+      ],
+      "venue": "arXiv",
+      "year": 2020,
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "type": "preprint"
+    },
+    "perez2018film": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1609/aaai.v32i1.11671",
+      "title": "FiLM: Visual Reasoning with a General Conditioning Layer",
+      "authors": [
+        "Ethan Perez",
+        "Florian Strub",
+        "Harm de Vries",
+        "Vincent Dumoulin",
+        "Aaron C. Courville"
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "year": 2018,
+      "volume": "32",
+      "issue": "1",
+      "page": "",
+      "type": "conference-paper"
+    },
+    "epstein1969rps": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1175/1520-0450(1969)008<0985:assfpf>2.0.co;2",
+      "title": "A Scoring System for Probability Forecasts of Ranked Categories",
+      "authors": [
+        "Edward S. Epstein"
+      ],
+      "venue": "Journal of applied meteorology",
+      "year": 1969,
+      "volume": "8",
+      "issue": "6",
+      "page": "985-987",
+      "type": "article"
+    },
+    "guo2017calibration": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.48550/arxiv.1706.04599",
+      "title": "On Calibration of Modern Neural Networks",
+      "authors": [
+        "Chuan Guo",
+        "Geoff Pleiss",
+        "Yu Sun",
+        "Kilian Q. Weinberger"
+      ],
+      "venue": "International Conference on Machine Learning",
+      "year": 2017,
+      "volume": "",
+      "issue": "",
+      "page": "1321-1330",
+      "type": "conference-paper"
+    },
+    "holm1979bonferroni": {
+      "source": "openalex_title_exact",
+      "verified": true,
+      "doi": "",
+      "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+      "authors": [
+        "Sture Holm"
+      ],
+      "venue": "Scandinavian Journal of Statistics",
+      "year": 1979,
+      "volume": "6",
+      "issue": "2",
+      "page": "65-70",
+      "type": "article"
+    },
+    "benjamini1995fdr": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "authors": [
+        "Yoav Benjamini",
+        "Yosef Hochberg"
+      ],
+      "venue": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+      "year": 1995,
+      "volume": "57",
+      "issue": "1",
+      "page": "289-300",
+      "type": "article"
+    },
+    "mcnemar1947note": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1007/bf02295996",
+      "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+      "authors": [
+        "Quinn McNemar"
+      ],
+      "venue": "Psychometrika",
+      "year": 1947,
+      "volume": "12",
+      "issue": "2",
+      "page": "153-157",
+      "type": "article"
+    },
+    "cohen1988statistical": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.4324/9780203771587",
+      "title": "Statistical Power Analysis for the Behavioral Sciences",
+      "authors": [
+        "Jacob Cohen"
+      ],
+      "venue": "Routledge eBooks",
+      "year": 2013,
+      "volume": "",
+      "issue": "",
+      "page": "",
+      "type": "book"
+    },
+    "hedges1981distribution": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.3102/10769986006002107",
+      "title": "Distribution Theory for Glass's Estimator of Effect Size and Related Estimators",
+      "authors": [
+        "Larry Vernon Hedges"
+      ],
+      "venue": "Journal of Educational Statistics",
+      "year": 1981,
+      "volume": "6",
+      "issue": "2",
+      "page": "107-128",
+      "type": "article"
+    },
+    "cliff1993dominance": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1037/0033-2909.114.3.494",
+      "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+      "authors": [
+        "Norman Cliff"
+      ],
+      "venue": "Psychological Bulletin",
+      "year": 1993,
+      "volume": "114",
+      "issue": "3",
+      "page": "494-509",
+      "type": "article"
+    },
+    "kapoor2023leakage": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1016/j.patter.2023.100804",
+      "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+      "authors": [
+        "Sayash Kapoor",
+        "Arvind Narayanan"
+      ],
+      "venue": "Patterns",
+      "year": 2023,
+      "volume": "4",
+      "issue": "9",
+      "page": "100804-100804",
+      "type": "article"
+    },
+    "zhou2023wyweb": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/2023.findings-acl.204",
+      "title": "WYWEB: A NLP Evaluation Benchmark For Classical Chinese",
+      "authors": [
+        "Bo Zhou",
+        "Qianglong Chen",
+        "Xiaomi Zhong",
+        "Xiaomi Zhong",
+        "Yin Zhang"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "year": 2023,
+      "volume": "",
+      "issue": "",
+      "page": "3294-3319",
+      "type": "conference-paper"
+    },
+    "wang2024hustobc": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1038/s41597-024-03807-x",
+      "title": "An open dataset for oracle bone character recognition and decipherment",
+      "authors": [
+        "Pengjie Wang",
+        "Kaile Zhang",
+        "Xinyu Wang",
+        "Shengwei Han",
+        "Yongge Liu",
+        "Jinpeng Wan",
+        "Haisu Guan",
+        "Zhebin Kuang",
+        "Lianwen Jin",
+        "Xiang Bai",
+        "Yuliang Liu"
+      ],
+      "venue": "Scientific Data",
+      "year": 2024,
+      "volume": "11",
+      "issue": "1",
+      "page": "976-976",
+      "type": "data-paper"
+    },
+    "chen2023chiwug": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/2023.lchange-1.10",
+      "title": "ChiWUG: A Graph-based Evaluation Dataset for Chinese Lexical Semantic Change Detection",
+      "authors": [
+        "Jing Chen",
+        "Emmanuele Chersoni",
+        "Dominik Schlechtweg",
+        "Jelena Prokić",
+        "Chu‐Ren Huang"
+      ],
+      "venue": "Workshop on Computational Approaches to Historical Language Change (LChange)",
+      "year": 2023,
+      "volume": "",
+      "issue": "",
+      "page": "93-99",
+      "type": "conference-paper"
+    }
+  },
+  "chinese": {
+    "wang2022sikubert": {
+      "verified": true,
+      "source": "journal_archive_njau_verified",
+      "authors": [
+        "王东波",
+        "刘畅",
+        "朱子赫",
+        "等"
+      ],
+      "title": "SikuBERT与SikuRoBERTa：面向数字人文的《四库全书》预训练模型构建及应用研究",
+      "venue": "图书馆论坛",
+      "year": 2022,
+      "volume": "42",
+      "issue": "6",
+      "page": "31-43",
+      "type_tag": "J"
+    },
+    "li2024guji": {
+      "verified": true,
+      "source": "journal_archive_whu_verified",
+      "authors": [
+        "李明杰",
+        "郑翔",
+        "关思雨"
+      ],
+      "title": "数字人文在古籍整理领域的应用路径及发展策略",
+      "venue": "中国图书馆学报",
+      "year": 2024,
+      "volume": "50",
+      "issue": "4",
+      "page": "21-38",
+      "type_tag": "J"
+    },
+    "chen2022guji": {
+      "verified": true,
+      "source": "journal_archive_cnki_pkudh_verified",
+      "authors": [
+        "陈力"
+      ],
+      "title": "数字人文视域下的古籍数字化与古典知识库建设问题",
+      "venue": "中国图书馆学报",
+      "year": 2022,
+      "volume": "48",
+      "issue": "2",
+      "page": "36-46",
+      "type_tag": "J"
+    },
+    "li2021gouxuan": {
+      "verified": true,
+      "source": "journal_archive_jlis_verified",
+      "authors": [
+        "李惠",
+        "陈涛",
+        "侯君明",
+        "等"
+      ],
+      "title": "钩玄提要——古籍目录智能分析工具构建",
+      "venue": "中国图书馆学报",
+      "year": 2021,
+      "volume": "47",
+      "issue": "4",
+      "page": "97-112",
+      "type_tag": "J"
+    },
+    "liu2023yinshu": {
+      "verified": true,
+      "source": "journal_archive_istic_verified",
+      "authors": [
+        "刘浏",
+        "齐月",
+        "刘雏菲",
+        "等"
+      ],
+      "title": "计算人文下的古籍引书研究及全文本知识库的构建",
+      "venue": "情报学报",
+      "year": 2023,
+      "volume": "42",
+      "issue": "12",
+      "page": "1498-1512",
+      "type_tag": "J"
+    },
+    "zhang2022shiji": {
+      "verified": true,
+      "source": "journal_archive_istic_dhcn_verified",
+      "authors": [
+        "张琪",
+        "王东波",
+        "黄水清",
+        "邓三鸿"
+      ],
+      "title": "史书多维知识重组与可视化研究——以《史记》为例",
+      "venue": "情报学报",
+      "year": 2022,
+      "volume": "41",
+      "issue": "2",
+      "page": "169-181",
+      "type_tag": "J"
+    },
+    "yan2023hanner": {
+      "verified": true,
+      "source": "journal_archive_libraryjournal_verified",
+      "authors": [
+        "严承希",
+        "唐雪梅",
+        "杨浩",
+        "等"
+      ],
+      "title": "汉文化圈古籍语料命名实体自动抽取的通用框架（HanNER）",
+      "venue": "情报学报",
+      "year": 2023,
+      "volume": "42",
+      "issue": "2",
+      "page": "203-216",
+      "type_tag": "J"
+    },
+    "liu2025llm_re": {
+      "verified": true,
+      "source": "journal_archive_istic_verified",
+      "authors": [
+        "刘畅",
+        "张琪",
+        "王东波",
+        "等"
+      ],
+      "title": "基于大语言模型技术的古籍限定域关系抽取及应用研究",
+      "venue": "情报学报",
+      "year": 2025,
+      "volume": "44",
+      "issue": "2",
+      "page": "200-219",
+      "type_tag": "J"
+    },
+    "wang2021duanju": {
+      "verified": true,
+      "source": "journal_archive_magtech_verified",
+      "authors": [
+        "王倩",
+        "王东波",
+        "李斌",
+        "等"
+      ],
+      "title": "面向海量典籍文本的深度学习自动断句与标点平台构建研究",
+      "venue": "数据分析与知识发现",
+      "year": 2021,
+      "volume": "5",
+      "issue": "3",
+      "page": "25-34",
+      "type_tag": "J"
+    },
+    "wu2024fine_ner": {
+      "verified": true,
+      "source": "journal_archive_magtech_verified",
+      "authors": [
+        "武帅",
+        "杨秀璋",
+        "何琳",
+        "公佐权"
+      ],
+      "title": "基于句法特征和Bert-BiLSTM-MHA-CRF的细粒度古籍实体识别研究",
+      "venue": "数据分析与知识发现",
+      "year": 2024,
+      "volume": "8",
+      "issue": "12",
+      "page": "136-148",
+      "type_tag": "J"
+    },
+    "zhang2021xianqin": {
+      "verified": true,
+      "source": "journal_archive_magtech_verified",
+      "authors": [
+        "张琪",
+        "江川",
+        "纪有书",
+        "等"
+      ],
+      "title": "面向多领域先秦典籍的分词词性一体化自动标注模型构建",
+      "venue": "数据分析与知识发现",
+      "year": 2021,
+      "volume": "5",
+      "issue": "3",
+      "page": "2-11",
+      "type_tag": "J"
+    },
+    "zhang2021obc": {
+      "verified": true,
+      "source": "journal_archive_aas_verified",
+      "authors": [
+        "张颐康",
+        "张恒",
+        "刘永革",
+        "刘成林"
+      ],
+      "title": "基于跨模态深度度量学习的甲骨文字识别",
+      "venue": "自动化学报",
+      "year": 2021,
+      "volume": "47",
+      "issue": "4",
+      "page": "791-800",
+      "type_tag": "J"
+    }
+  },
+  "summary": {
+    "en_verified": 25,
+    "en_total": 25,
+    "zh_verified": 12,
+    "zh_total": 12,
+    "all_passed": true
+  }
+}

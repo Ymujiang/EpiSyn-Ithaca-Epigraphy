@@ -1,0 +1,96 @@
+{
+  "raw_total": 88202,
+  "exact_duplicates_removed": 0,
+  "final_dedup_total": 78608,
+  "nature_ed_table1_counts": {
+    "train": 63014,
+    "validation": 7783,
+    "test": 7811,
+    "total": 78608
+  },
+  "official_split_counts": {
+    "train": 63011,
+    "test": 7808,
+    "validation": 7789
+  },
+  "rows_with_oov_chars": 0,
+  "date_available_count": 47269,
+  "date_available_pct": 60.13,
+  "near_dup_audit": {
+    "edges_jaccard_ge_035": 7569,
+    "edges_jaccard_ge_050": 4678,
+    "total_clusters": 72897,
+    "multi_doc_clusters": 4221,
+    "docs_in_multi_clusters": 9932,
+    "test_total": 7808,
+    "test_norm_exact_overlap_with_train": 185,
+    "test_jaccard_ge_035_with_train": 828,
+    "test_jaccard_ge_050_with_train": 586,
+    "test_rare_30char_substring_with_train": 2713,
+    "test_union_near_dup_overlap": 2741,
+    "test_union_near_dup_pct": 35.11,
+    "test_strict_disjoint": 5067,
+    "test_strict_disjoint_pct": 64.89,
+    "test_adjacent_phi_id_in_train": 5358,
+    "test_adjacent_phi_id_pct": 68.62,
+    "test_same_corpus_series_in_train": 1578,
+    "test_same_corpus_series_pct": 20.21
+  },
+  "distribution": {
+    "num_subregions": 84,
+    "top10_regions": {
+      "Attica": 10043,
+      "Ionia": 5314,
+      "Caria": 3791,
+      "Delphi": 3463,
+      "Egypt and Nubia": 3211,
+      "Macedonia": 2742,
+      "Phrygia": 2608,
+      "Lydia": 2548,
+      "Pisidia": 2254,
+      "unspecified subregion": 2230
+    },
+    "top10_region_share_pct": 48.6,
+    "tail_regions_rank36plus_share_pct": 10.07,
+    "era_counts": {
+      "Archaic (800-480 BCE)": 642,
+      "Classical (480-323 BCE)": 4464,
+      "Hellenistic (323-31 BCE)": 16060,
+      "Roman Imperial (31 BCE-300 CE)": 21995,
+      "Late Antique (300-800 CE)": 4108
+    },
+    "length_counts": {
+      "short (50-120)": 33668,
+      "medium (121-300)": 25654,
+      "long (301-768)": 12533,
+      "very_long (>768)": 6753
+    },
+    "corpus_series_counts": {
+      "OTHER": 62536,
+      "SEG": 7149,
+      "IG II2": 2218,
+      "IG V/IV/VII/IX/X/XI/XIV": 1977,
+      "BCH": 1510,
+      "CIL/OGIS/SIG": 1399,
+      "IK/I.Eph/I.Milet": 785,
+      "IG XII": 579,
+      "IG I3": 199,
+      "IC/I.Cret": 118,
+      "TAM": 67,
+      "ID/I.Delos": 52,
+      "FD III": 19
+    }
+  },
+  "athenian_decrees": {
+    "core_present": 21,
+    "core_total": 21,
+    "extended_present": 58,
+    "extended_total": 62
+  },
+  "split_manifest_sha256": {
+    "iphi_official_test_subsets.json": "5209a64687d6d37225742c4d74f435d80765168734c30b733df95a06765c7928",
+    "iphi_sandbox_cluster_disjoint.json": "c47c531a22a70bdf831f5e4925fcf9a75a78653f5d6473f043aef2b1d05a3b99",
+    "iphi_5fold_cluster_disjoint.json": "e58cc4de68c8b8a7d9f52cd2d96d83e68e2e924cf0126911109d8ffc85ae9a75",
+    "iphi_athenian_decrees_blacklist.json": "eb9cae5394256c4cd52468e0d261174bf0bbad74fc108f40e73484fc494bd97b"
+  }
+}

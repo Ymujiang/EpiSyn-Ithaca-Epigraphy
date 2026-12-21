@@ -1,0 +1,488 @@
+{
+  "sandbox_split_sha256": "c47c531a22a70bdf831f5e4925fcf9a75a78653f5d6473f043aef2b1d05a3b99",
+  "eval_benchmark_sha256": "49f2cb92a766e4c18e987edc356a1b2794f41779ed38a99c1dfd89f0fe67494e",
+  "local_gpu": "NVIDIA GeForce RTX 5080",
+  "precision": "BF16_AMP_FP32_MASTER",
+  "proxy_train_n": 20000,
+  "proxy_val_n": 4000,
+  "official_val_test_touched": false,
+  "best_candidate": "C7_CalibratedEMD_EpiSyn",
+  "best_score": -0.0739,
+  "candidates": [
+    {
+      "name": "C0_Baseline_Ithaca",
+      "description": "Unaltered Ithaca ([SOS] pooling, independent heads, KL date loss)",
+      "params": 49022967,
+      "hparams": {
+        "emd_w": 0.0,
+        "l1_w": 0.0,
+        "logit_adj_tau": 0.0,
+        "desc": "Unaltered Ithaca ([SOS] pooling, independent heads, KL date loss)"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 253.9,
+      "peak_vram_mb": 8351.7,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 14.06,
+        "region_top1_pct": 24.6,
+        "region_top3_pct": 43.28,
+        "region_macro_f1_pct": 5.11,
+        "region_ece": 0.0297,
+        "date_mean_years": 84.59,
+        "date_median_years": 46.22,
+        "date_crps": 6.9533,
+        "epigraphic_score": -0.4516
+      },
+      "layer_weights": {},
+      "status": "ACCEPTED_NEW_BEST"
+    },
+    {
+      "name": "C1_LayerPyramid_DisentangledPool",
+      "description": "C0 + 8-layer feature pyramid + task-disentangled multi-query attentive pooling",
+      "params": 53770772,
+      "hparams": {
+        "emd_w": 0.0,
+        "l1_w": 0.0,
+        "logit_adj_tau": 0.0,
+        "desc": "C0 + 8-layer feature pyramid + task-disentangled multi-query attentive pooling"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 312.4,
+      "peak_vram_mb": 10553.9,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 14.06,
+        "region_top1_pct": 31.62,
+        "region_top3_pct": 48.68,
+        "region_macro_f1_pct": 8.55,
+        "region_ece": 0.0319,
+        "date_mean_years": 77.56,
+        "date_median_years": 40.66,
+        "date_crps": 6.3074,
+        "epigraphic_score": -0.3059
+      },
+      "layer_weights": {
+        "mask": [
+          0.12278696149587631,
+          0.1243671253323555,
+          0.12985144555568695,
+          0.12609311938285828,
+          0.12452755868434906,
+          0.12413070350885391,
+          0.12401200085878372,
+          0.12423111498355865
+        ],
+        "region": [
+          0.13488340377807617,
+          0.1284133493900299,
+          0.11933375895023346,
+          0.12060712277889252,
+          0.12273610383272171,
+          0.12420191615819931,
+          0.12463771551847458,
+          0.12518662214279175
+        ],
+        "date": [
+          0.13224421441555023,
+          0.12491718679666519,
+          0.11825000494718552,
+          0.12219690531492233,
+          0.12408575415611267,
+          0.12554068863391876,
+          0.12611111998558044,
+          0.12665414810180664
+        ]
+      },
+      "status": "ACCEPTED_NEW_BEST"
+    },
+    {
+      "name": "C2_SpatioTemporal_FiLM",
+      "description": "C1 + bidirectional spatio-temporal cross-conditioning + FiLM restoration",
+      "params": 55576470,
+      "hparams": {
+        "emd_w": 0.0,
+        "l1_w": 0.0,
+        "logit_adj_tau": 0.0,
+        "desc": "C1 + bidirectional spatio-temporal cross-conditioning + FiLM restoration"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 322.5,
+      "peak_vram_mb": 10585.0,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 14.06,
+        "region_top1_pct": 31.85,
+        "region_top3_pct": 49.5,
+        "region_macro_f1_pct": 8.5,
+        "region_ece": 0.0258,
+        "date_mean_years": 76.2,
+        "date_median_years": 41.48,
+        "date_crps": 6.2557,
+        "epigraphic_score": -0.2901
+      },
+      "layer_weights": {
+        "mask": [
+          0.1231793761253357,
+          0.12410213053226471,
+          0.12415343523025513,
+          0.12585796415805817,
+          0.12596505880355835,
+          0.12551234662532806,
+          0.1254713237285614,
+          0.1257583200931549
+        ],
+        "region": [
+          0.1346811205148697,
+          0.12880966067314148,
+          0.12061025947332382,
+          0.12074850499629974,
+          0.1225244551897049,
+          0.12359794974327087,
+          0.12424279749393463,
+          0.12478526681661606
+        ],
+        "date": [
+          0.1330275684595108,
+          0.12578114867210388,
+          0.11799396574497223,
+          0.12187855690717697,
+          0.1237303614616394,
+          0.12521474063396454,
+          0.1259162276983261,
+          0.12645739316940308
+        ]
+      },
+      "status": "ACCEPTED_NEW_BEST"
+    },
+    {
+      "name": "C3_Ordinal_CDF_EMD_Loss",
+      "description": "C2 + ordinal CDF-EMD (RPS) + expected-year interval L1 date loss",
+      "params": 55576470,
+      "hparams": {
+        "emd_w": 0.6,
+        "l1_w": 0.5,
+        "logit_adj_tau": 0.0,
+        "desc": "C2 + ordinal CDF-EMD (RPS) + expected-year interval L1 date loss"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 321.6,
+      "peak_vram_mb": 10586.3,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 14.06,
+        "region_top1_pct": 23.5,
+        "region_top3_pct": 41.17,
+        "region_macro_f1_pct": 5.06,
+        "region_ece": 0.0231,
+        "date_mean_years": 65.54,
+        "date_median_years": 30.19,
+        "date_crps": 5.6555,
+        "epigraphic_score": -0.2722
+      },
+      "layer_weights": {
+        "mask": [
+          0.12167520076036453,
+          0.11900337040424347,
+          0.11887792497873306,
+          0.12596942484378815,
+          0.12753580510616302,
+          0.12820184230804443,
+          0.1289355605840683,
+          0.12980082631111145
+        ],
+        "region": [
+          0.1286572515964508,
+          0.1231580525636673,
+          0.11757708340883255,
+          0.12237273156642914,
+          0.12513883411884308,
+          0.1268918812274933,
+          0.12776634097099304,
+          0.1284378319978714
+        ],
+        "date": [
+          0.13438618183135986,
+          0.12927699089050293,
+          0.12016034126281738,
+          0.12073149532079697,
+          0.12265201658010483,
+          0.12372323870658875,
+          0.12441614270210266,
+          0.12465357035398483
+        ]
+      },
+      "status": "ACCEPTED_NEW_BEST"
+    },
+    {
+      "name": "C4_LocalMorphConv_EpiSyn",
+      "description": "C3 + multi-scale local morphological conv residual branch (Full EpiSyn-Ithaca)",
+      "params": 58669207,
+      "hparams": {
+        "emd_w": 0.6,
+        "l1_w": 0.5,
+        "logit_adj_tau": 0.0,
+        "desc": "C3 + multi-scale local morphological conv residual branch (Full EpiSyn-Ithaca)"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 344.1,
+      "peak_vram_mb": 11019.8,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 25.49,
+        "region_top1_pct": 23.62,
+        "region_top3_pct": 41.35,
+        "region_macro_f1_pct": 5.1,
+        "region_ece": 0.0204,
+        "date_mean_years": 65.12,
+        "date_median_years": 31.07,
+        "date_crps": 5.6337,
+        "epigraphic_score": -0.1525
+      },
+      "layer_weights": {
+        "mask": [
+          0.10722818970680237,
+          0.09957403689622879,
+          0.10654459148645401,
+          0.1245594173669815,
+          0.1361764520406723,
+          0.14079786837100983,
+          0.1418943703174591,
+          0.14322513341903687
+        ],
+        "region": [
+          0.12929774820804596,
+          0.12391693890094757,
+          0.11930165439844131,
+          0.1215018630027771,
+          0.12467577308416367,
+          0.1263209730386734,
+          0.12711526453495026,
+          0.12786975502967834
+        ],
+        "date": [
+          0.13389208912849426,
+          0.12891337275505066,
+          0.12023381888866425,
+          0.1203889548778534,
+          0.12300845235586166,
+          0.12408387660980225,
+          0.12455436587333679,
+          0.12492507696151733
+        ]
+      },
+      "status": "ACCEPTED_NEW_BEST"
+    },
+    {
+      "name": "C5_AggressiveLogitAdj_Rejected",
+      "description": "Diagnostic: C4 + aggressive inverse-frequency logit adjustment (tau=1.0)",
+      "params": 58669207,
+      "hparams": {
+        "emd_w": 0.6,
+        "l1_w": 0.5,
+        "logit_adj_tau": 1.0,
+        "desc": "Diagnostic: C4 + aggressive inverse-frequency logit adjustment (tau=1.0)"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 347.3,
+      "peak_vram_mb": 11014.5,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 25.3,
+        "region_top1_pct": 3.5,
+        "region_top3_pct": 4.9,
+        "region_macro_f1_pct": 1.42,
+        "region_ece": 0.0902,
+        "date_mean_years": 64.48,
+        "date_median_years": 29.9,
+        "date_crps": 5.518,
+        "epigraphic_score": -0.3547
+      },
+      "layer_weights": {
+        "mask": [
+          0.1105596125125885,
+          0.10378812998533249,
+          0.1042763888835907,
+          0.12353426963090897,
+          0.135022833943367,
+          0.13855814933776855,
+          0.1408379226922989,
+          0.1434227079153061
+        ],
+        "region": [
+          0.1280524730682373,
+          0.12341204285621643,
+          0.11896251887083054,
+          0.12250053137540817,
+          0.12550772726535797,
+          0.1264403611421585,
+          0.12717114388942719,
+          0.1279531568288803
+        ],
+        "date": [
+          0.13402564823627472,
+          0.12860046327114105,
+          0.12161107361316681,
+          0.12054426223039627,
+          0.12277788668870926,
+          0.12364191561937332,
+          0.12418695539236069,
+          0.12461178749799728
+        ]
+      },
+      "status": "REJECTED",
+      "reject_reason": "Aggressive inverse-frequency logit shift (tau=1.0) collapsed Region Top-1 to 3.50%."
+    },
+    {
+      "name": "C6_HeavyCrossAttn_Overparam",
+      "description": "Diagnostic: C4 + heavy extra 8-head full self-attention decoder block",
+      "params": 65757079,
+      "hparams": {
+        "emd_w": 0.6,
+        "l1_w": 0.5,
+        "logit_adj_tau": 0.0,
+        "desc": "Diagnostic: C4 + heavy extra 8-head full self-attention decoder block"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 1056.8,
+      "peak_vram_mb": 13017.7,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 25.35,
+        "region_top1_pct": 24.07,
+        "region_top3_pct": 41.65,
+        "region_macro_f1_pct": 5.09,
+        "region_ece": 0.0242,
+        "date_mean_years": 64.98,
+        "date_median_years": 31.61,
+        "date_crps": 5.5727,
+        "epigraphic_score": -0.148
+      },
+      "layer_weights": {
+        "mask": [
+          0.11627689003944397,
+          0.10880936682224274,
+          0.10656838864088058,
+          0.12452294677495956,
+          0.13204950094223022,
+          0.13549882173538208,
+          0.13736890256404877,
+          0.13890518248081207
+        ],
+        "region": [
+          0.1295912265777588,
+          0.12359493970870972,
+          0.11821000277996063,
+          0.12186025083065033,
+          0.1246294304728508,
+          0.12669241428375244,
+          0.12734077870845795,
+          0.12808093428611755
+        ],
+        "date": [
+          0.13441385328769684,
+          0.12936273217201233,
+          0.11928145587444305,
+          0.12105219811201096,
+          0.12271498143672943,
+          0.12391217052936554,
+          0.1244586631655693,
+          0.12480394542217255
+        ]
+      },
+      "status": "REJECTED_PARETO_INEFFICIENT",
+      "reject_reason": "Only +0.0045 score over C4 at 3.07x runtime (1056.8s vs 344.1s), +7.09M params, +2.0GB VRAM, and -0.14pp restoration."
+    },
+    {
+      "name": "C7_CalibratedEMD_EpiSyn",
+      "description": "C4 with gradient-balanced ordinal CDF-EMD (w=0.08) + interval L1 (w=0.25)",
+      "params": 58669207,
+      "hparams": {
+        "emd_w": 0.08,
+        "l1_w": 0.25,
+        "logit_adj_tau": 0.0,
+        "desc": "C4 with gradient-balanced ordinal CDF-EMD (w=0.08) + interval L1 (w=0.25)"
+      },
+      "epochs": 5,
+      "batch_size": 32,
+      "lr": 0.0003,
+      "seed": 42,
+      "train_sec": 352.8,
+      "peak_vram_mb": 11029.0,
+      "metrics": {
+        "n_total": 4000,
+        "n_dated": 2387,
+        "restor_char_acc_pct": 25.64,
+        "region_top1_pct": 30.28,
+        "region_top3_pct": 46.9,
+        "region_macro_f1_pct": 8.12,
+        "region_ece": 0.0301,
+        "date_mean_years": 64.53,
+        "date_median_years": 33.41,
+        "date_crps": 5.5316,
+        "epigraphic_score": -0.0739
+      },
+      "layer_weights": {
+        "mask": [
+          0.10868550837039948,
+          0.10441073030233383,
+          0.11180739849805832,
+          0.12650330364704132,
+          0.13383565843105316,
+          0.13694451749324799,
+          0.13828332722187042,
+          0.13952955603599548
+        ],
+        "region": [
+          0.13318531215190887,
+          0.1269548386335373,
+          0.11925562471151352,
+          0.12170097231864929,
+          0.12348425388336182,
+          0.12460441142320633,
+          0.1251547634601593,
+          0.12565980851650238
+        ],
+        "date": [
+          0.13322871923446655,
+          0.12758399546146393,
+          0.1206640899181366,
+          0.12160113453865051,
+          0.12321135401725769,
+          0.12414581328630447,
+          0.12460093945264816,
+          0.1249639242887497
+        ]
+      },
+      "status": "ACCEPTED_NEW_BEST"
+    }
+  ]
+}
