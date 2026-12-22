@@ -82,7 +82,7 @@
         "Yang, Li",
         "Amr AbdelFatah Ahmed"
       ],
-      "venue": "neural information processing systems",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
       "year": 2020,
       "volume": "33",
       "issue": "",
@@ -104,7 +104,7 @@
         "Łukasz Kaiser",
         "Illia Polosukhin"
       ],
-      "venue": "neural information processing systems",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
       "year": 2017,
       "volume": "30",
       "issue": "",
@@ -130,7 +130,7 @@
       "source": "openalex_doi",
       "verified": true,
       "doi": "10.1017/s000983880800058x",
-      "title": "AFTER THE THREE-BAR SIGMA CONTROVERSY: THE HISTORY OF ATHENIAN IMPERIALISM REASSESSED",
+      "title": "After the three-bar sigma controversy: the history of Athenian imperialism reassessed",
       "authors": [
         "Peter John Rhodes"
       ],
@@ -189,7 +189,7 @@
         "Yuan Jie Cao",
         "Regina Barzilay"
       ],
-      "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+      "venue": "Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (ACL)",
       "year": 2019,
       "volume": "",
       "issue": "",
@@ -258,7 +258,7 @@
       "authors": [
         "Edward S. Epstein"
       ],
-      "venue": "Journal of applied meteorology",
+      "venue": "Journal of Applied Meteorology",
       "year": 1969,
       "volume": "8",
       "issue": "6",
@@ -363,7 +363,7 @@
       "source": "openalex_doi",
       "verified": true,
       "doi": "10.1037/0033-2909.114.3.494",
-      "title": "Dominance statistics: Ordinal analyses to answer ordinal questions.",
+      "title": "Dominance statistics: Ordinal analyses to answer ordinal questions",
       "authors": [
         "Norman Cliff"
       ],
@@ -387,7 +387,7 @@
       "year": 2023,
       "volume": "4",
       "issue": "9",
-      "page": "100804-100804",
+      "page": "100804",
       "type": "article"
     },
     "zhou2023wyweb": {
@@ -398,7 +398,6 @@
       "authors": [
         "Bo Zhou",
         "Qianglong Chen",
-        "Xiaomi Zhong",
         "Xiaomi Zhong",
         "Yin Zhang"
       ],
@@ -431,7 +430,7 @@
       "year": 2024,
       "volume": "11",
       "issue": "1",
-      "page": "976-976",
+      "page": "976",
       "type": "data-paper"
     },
     "chen2023chiwug": {
@@ -451,6 +450,96 @@
       "volume": "",
       "issue": "",
       "page": "93-99",
+      "type": "conference-paper"
+    },
+    "assael2025aeneas": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1038/s41586-025-09292-5",
+      "title": "Contextualizing ancient texts with generative neural networks",
+      "authors": [
+        "Yannis M. Assael",
+        "Thea Sommerschield",
+        "Alison E. Cooley",
+        "Brendan Shillingford"
+      ],
+      "venue": "Nature",
+      "year": 2025,
+      "volume": "645",
+      "issue": "8079",
+      "page": "141-147",
+      "type": "article"
+    },
+    "lee2022dedup": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/2022.acl-long.577",
+      "title": "Deduplicating Training Data Makes Language Models Better",
+      "authors": [
+        "Katherine Lee",
+        "Daphne Ippolito",
+        "Andrew Nystrom",
+        "Chiyuan Zhang"
+      ],
+      "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "year": 2022,
+      "volume": "",
+      "issue": "",
+      "page": "8424-8445",
+      "type": "conference-paper"
+    },
+    "sainz2023contamination": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.18653/v1/2023.findings-emnlp.722",
+      "title": "NLP Evaluation in trouble: On the Need to Measure LLM Data Contamination for each Benchmark",
+      "authors": [
+        "Oscar Sainz",
+        "Jon Ander Campos",
+        "Iker García-Ferrero",
+        "Julen Etxaniz"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP",
+      "year": 2023,
+      "volume": "",
+      "issue": "",
+      "page": "10776-10787",
+      "type": "conference-paper"
+    },
+    "mehrabi2021fairness": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.1145/3457607",
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "authors": [
+        "Ninareh Mehrabi",
+        "Fred Morstatter",
+        "Nripsuta Ani Saxena",
+        "Kristina Lerman"
+      ],
+      "venue": "ACM Computing Surveys",
+      "year": 2021,
+      "volume": "54",
+      "issue": "6",
+      "page": "1-35",
+      "type": "article"
+    },
+    "menon2021logitadj": {
+      "source": "openalex_doi",
+      "verified": true,
+      "doi": "10.48550/arXiv.2007.07314",
+      "title": "Long-Tail Learning via Logit Adjustment",
+      "authors": [
+        "Aditya Krishna Menon",
+        "Sadeep Jayasumana",
+        "Ankit Singh Rawat",
+        "Himanshu Jain"
+      ],
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "year": 2021,
+      "volume": "",
+      "issue": "",
+      "page": "",
       "type": "conference-paper"
     }
   },
@@ -654,13 +743,92 @@
       "issue": "4",
       "page": "791-800",
       "type_tag": "J"
+    },
+    "zhang2024suyuan": {
+      "verified": true,
+      "source": "journal_archive_istic_verified",
+      "authors": [
+        "张琪",
+        "孔嘉",
+        "胡昊天",
+        "等"
+      ],
+      "title": "重建知识源流：将结构化知识自动溯源至史籍原文",
+      "venue": "情报学报",
+      "year": 2024,
+      "volume": "43",
+      "issue": "4",
+      "page": "405-415",
+      "type_tag": "J"
+    },
+    "lu2024llm_eval": {
+      "verified": true,
+      "source": "journal_archive_istic_verified",
+      "authors": [
+        "陆伟",
+        "刘寅鹏",
+        "石湘",
+        "等"
+      ],
+      "title": "大模型驱动的学术文本挖掘——推理端指令策略构建及能力评测",
+      "venue": "情报学报",
+      "year": 2024,
+      "volume": "43",
+      "issue": "8",
+      "page": "946-959",
+      "type_tag": "J"
+    },
+    "xu2025muner": {
+      "verified": true,
+      "source": "journal_archive_istic_verified",
+      "authors": [
+        "许乾坤",
+        "王东波",
+        "刘禹彤",
+        "等"
+      ],
+      "title": "基于MU序列标注的古籍命名实体识别研究",
+      "venue": "情报学报",
+      "year": 2025,
+      "volume": "44",
+      "issue": "6",
+      "page": "736-747",
+      "type_tag": "J"
+    },
+    "xiao2023zhuanti": {
+      "verified": true,
+      "source": "journal_archive_whu_verified",
+      "authors": [
+        "肖鹏"
+      ],
+      "title": "把“专题数据库”作为方法：数字人文的重新认识及其在AI时代的发展趋势",
+      "venue": "图书情报知识",
+      "year": 2023,
+      "volume": "40",
+      "issue": "5",
+      "page": "16-27",
+      "type_tag": "J"
+    },
+    "xia2024memory": {
+      "verified": true,
+      "source": "journal_archive_whu_verified",
+      "authors": [
+        "夏翠娟"
+      ],
+      "title": "文化记忆：从后现代到后数字时代",
+      "venue": "图书情报知识",
+      "year": 2024,
+      "volume": "41",
+      "issue": "6",
+      "page": "75-82",
+      "type_tag": "J"
     }
   },
   "summary": {
-    "en_verified": 25,
-    "en_total": 25,
-    "zh_verified": 12,
-    "zh_total": 12,
+    "en_verified": 30,
+    "en_total": 30,
+    "zh_verified": 17,
+    "zh_total": 17,
     "all_passed": true
   }
 }

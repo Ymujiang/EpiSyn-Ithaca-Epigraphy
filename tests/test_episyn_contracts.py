@@ -88,3 +88,16 @@ def test_athenian_blacklist_complete_62_ids():
     assert len(bl["extended_blacklist_ids"]) == 62
     assert len(bl["present_extended_ids"]) == 58
     assert len(bl["core_decrees"]) == 21
+
+
+def test_track3c_convergence_ledger_valid():
+    t3c_path = ROOT / "results" / "track3c_fold0_convergence.json"
+    if not t3c_path.is_file():
+        return
+    d = json.loads(t3c_path.read_text(encoding="utf-8"))
+    assert d["fold"] == 0 and d["epochs"] == 8
+    for mk in ("Ithaca-Scratch", "Ithaca-Scratch-Wide", "EpiSyn-Scratch"):
+        eps = d["models"][mk]["epochs"]
+        assert len(eps) == 8
+        assert [e["epoch"] for e in eps] == list(range(1, 9))
+        assert len(d["posthoc_logit_adjustment"][mk]) == 7

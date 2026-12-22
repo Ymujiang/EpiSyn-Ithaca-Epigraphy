@@ -11,8 +11,9 @@
 
 ## 核心实证结果 / Key Results (NVIDIA RTX 5080, 100% Same-Hardware)
 - **Gate 0 官权复现**：Region Top-1 `71.20%` (pub `70.8%`), Top-3 `82.38%` (`82.1%`), Date Mean `29.13y` (`29.3y`), Median `2.98y` (`3.0y`), Restor Top-20 `78.50%` (`78.3%`), no-guess CER `26.63%` (`26.3%`).
-- **隐性泄露剖析**：官方 `id%10` 测试集含 `35.11%` (2,741/7,808) 近重复/稀缺子串重叠；严格簇隔离子集 Region Top-1 下降 `23.19 pp` (`86.25% -> 63.06%`), Date Mean 恶化 `+20.30y` (`16.94y -> 37.24y`).
-- **Track 3B 五折严格簇隔离从头交叉验证 (`n=78,608`)**：`EpiSyn-Scratch` (58.67M) 全面优于 `Ithaca-Scratch` (49.02M) 与参数对齐 `Ithaca-Scratch-Wide` (58.37M)：Restor `26.34%` vs `14.28%/14.28%` (`+12.06 pp`), RegT1 `31.09%` vs `25.27%/27.25%`, RegMF1 `7.35%` vs `4.37%/5.40%`, Date `66.55y` vs `88.60y/85.32y`, CRPS `5.634` vs `7.189/6.883` (`McNemar χ²=1971.0, OR=2.516`).
+- **隐性泄漏剖析**：官方 `id%10` 测试集含 `35.11%` (2,741/7,808) 近重复/稀缺子串重叠；严格簇隔离子集 Region Top-1 下降 `23.19 pp` (`86.25% -> 63.06%`), Date Mean 恶化 `+20.30y` (`16.94y -> 37.24y`).
+- **Track 3B 五折严格簇隔离从头交叉验证 (`n=78,608`)**：`EpiSyn-Scratch` (58.67M) 全面优于 `Ithaca-Scratch` (49.02M) 与参数对齐 `Ithaca-Scratch-Wide` (58.37M)：Restor `26.34%` vs `14.28%/14.28%` (`+12.06 pp`), RegT1 `31.09%` vs `25.27%/27.05%`, RegMF1 `7.35%` vs `4.37%/5.40%`, Date `66.55y` vs `88.60y/85.32y`, CRPS `5.634` vs `7.189/6.883` (`McNemar χ²=1971.0, OR=2.516`).
+- **Track 3C Fold-0 长周期收敛曲线 (`8 Epochs = 4× Track 3B`) & 后验轻度 Logit 调整**：验证更长训练预算下 `EpiSyn-Scratch` 与基线及参数对齐宽头对照的渐近收敛差距，以及仅使用训练集经验先验 `π_train` 的后验温度扫描 (`τ∈[0, 1]`)，完整账本见 `results/track3c_fold0_convergence.json`。
 - **Track 4 古典雅典争议法令重断代**（严格排除官方 62 个黑名单中全部 58 件在库铭文）：21 件核心法令距学界新断代平均误差 `EpiSyn-Scratch-AthExcl` `22.74y` vs `Ithaca-Scratch-AthExcl` `33.39y` vs 传统 PHI `23.17y`.
 
 ## 快速开始 / Quick Start
